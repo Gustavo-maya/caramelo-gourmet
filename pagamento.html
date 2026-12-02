@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagamento | Doces Gourmet Caramelo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <a class="link-pular-conteudo" href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <section class="barra-acessibilidade" aria-label="Recursos de acessibilidade">
+    <span class="titulo-acessibilidade">Inclusão digital</span>
+    <span class="texto-acessibilidade">Ajuste a visualização:</span>
+    <button type="button" class="controle-acessibilidade" id="diminuir-texto" aria-label="Diminuir tamanho do texto">A−</button>
+    <button type="button" class="controle-acessibilidade" id="aumentar-texto" aria-label="Aumentar tamanho do texto">A+</button>
+    <button type="button" class="controle-acessibilidade botao-contraste" id="alternar-contraste" aria-pressed="false">Alto contraste</button>
+    <button type="button" class="controle-acessibilidade" id="restaurar-acessibilidade">Restaurar</button>
+  </section>
+  <div class="aviso-topo">Seu pedido está quase pronto <span>✦</span> Confira os itens</div>
+  <header class="cabecalho-site">
+    <a class="marca-loja" href="index.html"><span class="simbolo-marca">C</span><span><strong>Doces Gourmet</strong><small>CARAMELO</small></span></a>
+    <nav class="navegacao-simples"><a href="index.html">Catálogo</a><a class="ativo" href="pagamento.html">Pagamento</a></nav>
+    <a class="atalho-sacola" href="index.html">Adicionar mais <span>+</span></a>
+  </header>
+  <main id="conteudo-principal" class="secao-pagamento" tabindex="-1">
+    <div class="introducao-pagamento">
+      <span class="texto-destaque">FINALIZAÇÃO DO PEDIDO</span>
+      <h1>Seu pedido, <em>do seu jeito.</em></h1>
+      <p>Confira os produtos, informe seus dados e escolha como deseja pagar.</p>
+    </div>
+    <div class="estrutura-finalizacao">
+      <section class="painel-finalizacao">
+        <div class="titulo-finalizacao"><h2>Resumo do pedido</h2><span id="quantidade-itens">0 itens</span></div>
+        <div class="lista-itens-pedido" id="lista-itens-pedido"><div class="sacola-vazia">Sua sacola está vazia. Volte ao catálogo para escolher seus doces.</div></div>
+        <div class="linha-subtotal"><span>Subtotal</span><strong id="valor-subtotal">R$ 0,00</strong></div>
+        <p class="aviso-pedido-minimo" id="aviso-pedido-minimo">Pedido mínimo: R$ 9,90.</p>
+        <a class="link-voltar" href="index.html">← Voltar ao catálogo</a>
+      </section>
+      <form class="painel-finalizacao painel-cliente" id="formulario-pedido">
+        <h2>Dados e pagamento</h2>
+        <label class="rotulo-cliente" for="nome-cliente">Nome completo</label>
+        <input id="nome-cliente" type="text" placeholder="Digite seu nome" maxlength="80" required>
+        <label class="rotulo-cliente" for="telefone-cliente">Telefone</label>
+        <input id="telefone-cliente" type="tel" placeholder="(11) 99999-9999" maxlength="20" required>
+        <label class="rotulo-cliente" for="forma-pagamento">Forma de pagamento</label>
+        <select id="forma-pagamento" required>
+          <option value="">Selecione uma opção</option>
+          <option value="PIX">PIX</option><option value="Dinheiro">Dinheiro</option>
+          <option value="Cartão de crédito">Cartão de crédito</option><option value="Cartão de débito">Cartão de débito</option>
+        </select>
+        <label class="rotulo-cliente" for="observacoes-pedido">Observações (opcional)</label>
+        <textarea id="observacoes-pedido" rows="3" placeholder="Alguma observação sobre seu pedido?"></textarea>
+        <button class="botao botao-escuro botao-finalizar" id="botao-finalizar" type="submit" disabled>Enviar pedido pelo WhatsApp ↗</button>
+        <small class="aviso-pagamento">O pagamento será combinado e confirmado diretamente com a loja pelo WhatsApp. Este site não processa pagamentos online.</small>
+      </form>
+    </div>
+  </main>
+  <footer><strong>Doces Gourmet Caramelo</strong><p class="nota-inclusao">Este site oferece recursos de acessibilidade para facilitar a navegação e a leitura por diferentes pessoas.</p><p>Obrigado por escolher nossos doces!</p><small>© <span id="ano-atual"></span> Doces Gourmet Caramelo.</small></footer>
+  <div class="aviso-flutuante" id="aviso-flutuante" role="status" aria-live="polite"></div>
+  <script src="js/acessibilidade.js"></script>
+  <script type="module" src="js/pagamento.js"></script>
+</body>
+</html>
