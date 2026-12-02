@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo | Doces Gourmet Caramelo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <a class="link-pular-conteudo" href="#conteudo-principal">Pular para o conteúdo principal</a>
+  <section class="barra-acessibilidade" aria-label="Recursos de acessibilidade">
+    <span class="titulo-acessibilidade">Inclusão digital</span>
+    <span class="texto-acessibilidade">Ajuste a visualização:</span>
+    <button type="button" class="controle-acessibilidade" id="diminuir-texto"
+      aria-label="Diminuir tamanho do texto">A−</button>
+    <button type="button" class="controle-acessibilidade" id="aumentar-texto"
+      aria-label="Aumentar tamanho do texto">A+</button>
+    <button type="button" class="controle-acessibilidade botao-contraste" id="alternar-contraste"
+      aria-pressed="false">Alto contraste</button>
+    <button type="button" class="controle-acessibilidade" id="restaurar-acessibilidade">Restaurar</button>
+  </section>
+  <div class="aviso-topo">Doces artesanais feitos com carinho <span>✦</span> Escolha seus favoritos</div>
+  <header class="cabecalho-site">
+    <a class="marca-loja" href="index.html"><span class="simbolo-marca"><img src="/assets/WhatsApp Image 2026-12-01 at 15.14.19.jpeg" alt="Logo Doces Gourmet Caramelo"></span><span><strong>Doces
+          Gourmet</strong><small>CARAMELO</small></span></a>
+    <nav class="navegacao-simples"><a class="ativo" href="index.html">Catálogo</a><a href="pagamento.html">Pagamento</a>
+    </nav>
+    <a class="atalho-sacola" href="pagamento.html">Minha sacola <span id="quantidade-sacola">0</span></a>
+  </header>
+  <main id="conteudo-principal" tabindex="-1">
+    <section class="secao secao-catalogo" id="cardapio">
+      <div class="titulo-secao">
+        <div><span class="texto-destaque">DOCES GOURMET CARAMELO</span>
+          <h1>Nosso <em>catálogo</em></h1>
+          <p>Escolha seus doces favoritos e adicione à sacola.</p>
+        </div>
+        <div class="contagem-produtos"><strong id="quantidade-produtos">0</strong><span>produtos<br>encontrados</span>
+        </div>
+      </div>
+      <div class="ferramentas-catalogo">
+        <label class="campo-busca"><span>⌕</span><input id="campo-busca-produto" type="search"
+            placeholder="Buscar um doce..." aria-label="Buscar produtos"></label>
+        <div class="lista-categorias" id="lista-categorias"></div>
+      </div>
+      <div class="grade-produtos" id="grade-produtos" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer><strong>Doces Gourmet Caramelo</strong>
+    <p class="nota-inclusao">Este site oferece recursos de acessibilidade para facilitar a navegação e a leitura por
+      diferentes pessoas.</p>
+    <p>Catálogo de doces artesanais.</p><small>© <span id="ano-atual"></span> Doces Gourmet Caramelo.</small>
+  </footer>
+  <div class="aviso-flutuante" id="aviso-flutuante" role="status" aria-live="polite"></div>
+  <script src="js/acessibilidade.js"></script>
+  <script type="module" src="js/catalogo.js"></script>
+</body>
+
+</html>
